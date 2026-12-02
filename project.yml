@@ -1,0 +1,31 @@
+name: GitarAtlasi
+options:
+  deploymentTarget:
+    iOS: '15.0'
+targets:
+  GitarAtlasi:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - path: Web
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gitaratlasi.app
+        SWIFT_VERSION: '5.0'
+        TARGETED_DEVICE_FAMILY: '1,2'
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.4.2'
+        CURRENT_PROJECT_VERSION: '3361'
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Deepertuar
+        NSBluetoothAlwaysUsageDescription: BeatBuddy ve MIDI Maestro bağlantısı için Bluetooth MIDI kullanılır.
+        NSMicrophoneUsageDescription: Türkçe sesli şarkı aramak için mikrofon kullanılır.
+        NSSpeechRecognitionUsageDescription: Şarkı, sanatçı ve söz aramak için konuşma tanıma kullanılır.
+        NSFaceIDUsageDescription: Hesap şifresini görüntülemek ve değiştirmek için kimlik doğrulaması kullanılır.
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
